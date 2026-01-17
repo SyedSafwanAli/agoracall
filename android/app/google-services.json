@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "305321855695",
+    "project_id": "edustream-live",
+    "storage_bucket": "edustream-live.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:305321855695:android:cdf082b2ab0001490cc5ba",
+        "android_client_info": {
+          "package_name": "com.example.agoracall"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDMp43cMeKcuqcN-5s6SQ-Ju9dKngPSQDc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
